@@ -1,0 +1,46 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: d598a028ba0172349a9176133881354e
+      size: 2815
+    outs:
+    - path: download/drugs.parquet
+      hash: md5
+      md5: 5c261fdec6734ead1c7f8c185528acc9
+      size: 515070
+    - path: download/interactions.parquet
+      hash: md5
+      md5: a41c7d62a4981e8ce21b2816e8d6e0ec
+      size: 148209047
+    - path: download/targets.parquet
+      hash: md5
+      md5: b5f7d7dc903c12bff55dfd0863c83cc9
+      size: 11461906
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/drugs.parquet
+      hash: md5
+      md5: 5c261fdec6734ead1c7f8c185528acc9
+      size: 515070
+    - path: download/interactions.parquet
+      hash: md5
+      md5: a41c7d62a4981e8ce21b2816e8d6e0ec
+      size: 148209047
+    - path: download/targets.parquet
+      hash: md5
+      md5: b5f7d7dc903c12bff55dfd0863c83cc9
+      size: 11461906
+    - path: stages/02_build.py
+      hash: md5
+      md5: 166f98bf19da6118a7b2d7e51240f2d7
+      size: 1362
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 79b3c6490a296ef412ec74c1e91b55ef
+      size: 122331272

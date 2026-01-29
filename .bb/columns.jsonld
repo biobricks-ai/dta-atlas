@@ -1,0 +1,94 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "bao": "http://www.bioassayontology.org/bao#",
+    "sio": "http://semanticscience.org/resource/"
+  },
+  "columns": [
+    {
+      "name": "drugbank_id",
+      "description": "DrugBank Identifier",
+      "dataType": "string"
+    },
+    {
+      "name": "uniprot_id",
+      "description": "UniProt Identifier",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string of the drug",
+      "dataType": "string"
+    },
+    {
+      "name": "sequence",
+      "@type": "bao:BAO_0002818",
+      "description": "Protein amino acid sequence",
+      "dataType": "string"
+    },
+    {
+      "name": "drugbank_name",
+      "description": "Drug Name from DrugBank",
+      "dataType": "string"
+    },
+    {
+      "name": "uniprot_name",
+      "description": "Protein Name from UniProt",
+      "dataType": "string"
+    },
+    {
+      "name": "DeepDTA_kd",
+      "description": "Predicted pKd using DeepDTA",
+      "unitCode": "pKd",
+      "dataType": "float"
+    },
+    {
+      "name": "DeepDTA_ki",
+      "description": "Predicted pKi using DeepDTA",
+      "unitCode": "pKi",
+      "dataType": "float"
+    },
+    {
+      "name": "DeepDTA_ic50",
+      "description": "Predicted pIC50 using DeepDTA",
+      "unitCode": "pIC50",
+      "dataType": "float"
+    },
+    {
+      "name": "avg_kd",
+      "description": "Average predicted pKd across models",
+      "unitCode": "pKd",
+      "dataType": "float"
+    },
+    {
+      "name": "avg_ki",
+      "description": "Average predicted pKi across models",
+      "unitCode": "pKi",
+      "dataType": "float"
+    },
+    {
+      "name": "avg_ic50",
+      "description": "Average predicted pIC50 across models",
+      "unitCode": "pIC50",
+      "dataType": "float"
+    },
+    {
+      "name": "ci_kd",
+      "description": "Confidence Interval for pKd",
+      "dataType": "float"
+    },
+    {
+      "name": "ci_ki",
+      "description": "Confidence Interval for pKi",
+      "dataType": "float"
+    },
+    {
+      "name": "ci_ic50",
+      "description": "Confidence Interval for pIC50",
+      "dataType": "float"
+    }
+  ]
+}

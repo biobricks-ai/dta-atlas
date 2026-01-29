@@ -1,0 +1,10 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "DTA Atlas: A Massive-Scale Drug Repurposing Database",
+  "url": "https://zenodo.org/records/8406762",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "Zenodo",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "citation": "Sümen, M., & Öztürk, H. (2023). DTA Atlas: A Massive-Scale Drug Repurposing Database [Data set]. Zenodo. https://doi.org/10.5281/zenodo.8406762"
+}

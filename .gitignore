@@ -1,0 +1,11 @@
+download/
+.venv/
+__pycache__/
+*.parquet
+*.zip
+*.zip.part
+check_header.py
+find_parquet.py
+inspect_files.py
+inspect_interactions.py
+list_zip.py

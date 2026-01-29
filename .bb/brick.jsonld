@@ -1,0 +1,25 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dcterms": "http://purl.org/dc/terms/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "@type": "dcat:Dataset",
+  "name": "dta-atlas",
+  "description": "DTA Atlas is a massive-scale drug-target interaction database containing predicted binding affinities and SMILES strings. It covers the entire human proteome (20,315 targets) and 10,789 drug-like molecules. IMPORTANT: This BioBrick contains a subset (1,000,000 interactions) of the full ~220M interaction dataset, corresponding to the first partition of the original data. The full dataset is too large (25GB compressed) for standard distribution.",
+  "keywords": ["drug repurposing", "drug-target interaction", "affinity", "DTA", "deep learning", "toxicology"],
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "dateCreated": "2026-01-29",
+  "version": "1.0.0",
+  "creator": {"@type": "Organization", "name": "BioBricks.ai"},
+  "distribution": [{
+    "@type": "dcat:Distribution",
+    "name": "data.parquet",
+    "contentUrl": "brick/data.parquet",
+    "encodingFormat": "application/x-parquet"
+  }],
+  "measurementTechnique": "Computational Prediction (DeepDTA, GAT_GCN, GCNNet, GINConvNet, MLTLE)",
+  "variableMeasured": ["pKd", "pKi", "pIC50"]
+}
